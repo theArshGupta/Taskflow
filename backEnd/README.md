@@ -1,4 +1,4 @@
-# TaskFlow API v2 — upgraded from the actual Day 5 company backend
+TaskFlow 
 
 This archive preserves `backEnd/`, singular `.controller.js`, `.service.js`, `.model.js`, `middleware/`, the `data/taskRepository.js` layer, Pino/request IDs, the original health and static routes, the optional unused Redis config, and the Mocha test scaffold. Day 5 already used Mongoose. Day 6 extends that schema and adds authentication/authorization. The service supplies membership and ownership filters to the repository; direct repository access is not an HTTP API.
 
