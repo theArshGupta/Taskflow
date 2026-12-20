@@ -1,0 +1,5 @@
+.settings { margin-top: 14px; border: 1px solid var(--line); border-radius: 12px; padding: 10px; font-size: 13px; }
+.settings summary { cursor: pointer; color: var(--green); font-weight: 700; }
+.settings form { display: grid; gap: 8px; margin-top: 12px; }
+.settings input { min-width: 0; font-size: 13px; }
+.settings p { font-size: 12px; overflow-wrap: anywhere; }

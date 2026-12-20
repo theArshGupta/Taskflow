@@ -1,0 +1,13 @@
+{
+  "name": "taskflow-final",
+  "private": true,
+  "scripts": {
+    "dev:backend": "npm --prefix backEnd start",
+    "dev:frontend": "npm --prefix frontEnd run dev",
+    "build:frontend": "npm --prefix frontEnd run build",
+    "test:backend:unit": "npm --prefix backEnd run test:unit",
+    "test:backend": "npm --prefix backEnd test",
+    "test:frontend": "npm --prefix frontEnd test",
+    "test": "npm run test:backend:unit && npm run test:frontend"
+  }
+}

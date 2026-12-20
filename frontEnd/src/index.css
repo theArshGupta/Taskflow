@@ -1,0 +1,330 @@
+/* Recovered Day 3 handwritten global palette. Component rules live in CSS Modules. */
+@import url("https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=Kalam:wght@400;700&display=swap");
+:root {
+  font-family: "Kalam", "Segoe Print", "Bradley Hand", "Comic Sans MS", cursive;
+  color: #34303e;
+  background: #faf7fc;
+  font-synthesis: none;
+  color-scheme: light;
+  --bg: #faf7fc;
+  --panel: #fffefd;
+  --text: #34303e;
+  --muted: #655e70;
+  --line: #9a91a3;
+  --green: #5c4089;
+  --green-dark: #443064;
+  --soft: #eee3ff;
+  --red: #922e50;
+  --red-soft: #fce0ec;
+  --lavender: #e8dbfa;
+  --blue: #dcecfb;
+  --yellow: #fff2c7;
+  --mint: #e5f4d7;
+  --pink: #fbe0ed;
+  --mint-ink: #385a31;
+  --yellow-ink: #6d531a;
+  --primary-bg: #e5d6fa;
+  --primary-hover: #d8c4f4;
+  --primary-ink: #37244f;
+  --danger-bg: #f8c9da;
+  --danger-hover: #f3b2c9;
+  --sidebar: #fffafc;
+  --focus: #7146b3;
+  --shadow: 3px 4px 0 #ddd5e6;
+  --wash:
+    radial-gradient(ellipse at 0% 0%, #e3effb 0%, transparent 44%),
+    radial-gradient(ellipse at 100% 10%, #f5e2fa 0%, transparent 48%),
+    radial-gradient(ellipse at 12% 100%, #fff2d2 0%, transparent 45%), var(--bg);
+  --heading-font: "Caveat", "Kalam", "Segoe Print", "Bradley Hand", cursive;
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #211c2d;
+  --panel: #2f293a;
+  --text: #f8f2ff;
+  --muted: #c8bed2;
+  --line: #82758e;
+  --green: #dec8ff;
+  --green-dark: #f0e3ff;
+  --soft: #48365e;
+  --red: #ffb9d1;
+  --red-soft: #583044;
+  --lavender: #49355f;
+  --blue: #30465e;
+  --yellow: #514629;
+  --mint: #354b38;
+  --pink: #54364e;
+  --mint-ink: #d2efc7;
+  --yellow-ink: #ffe6a2;
+  --primary-bg: #ddc6fa;
+  --primary-hover: #eedfff;
+  --primary-ink: #332044;
+  --danger-bg: #63364d;
+  --danger-hover: #77415d;
+  --sidebar: #292235;
+  --focus: #d9b8ff;
+  --shadow: 3px 4px 0 #17121f;
+  --wash:
+    radial-gradient(ellipse at 0% 0%, #283a50 0%, transparent 45%),
+    radial-gradient(ellipse at 100% 10%, #3e2c50 0%, transparent 48%), var(--bg);
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  min-width: 320px;
+  background: var(--wash);
+  background-attachment: fixed;
+  color: var(--text);
+  min-height: 100vh;
+  font-size: 16px;
+  line-height: 1.5;
+}
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+button,
+.button,
+.small-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  border: 1px solid var(--line);
+  background: var(--panel);
+  color: var(--text);
+  border-radius: 13px;
+  padding: 10px 15px;
+  font-weight: 650;
+  font-size: 14px;
+  cursor: pointer;
+  transition:
+    background 0.18s,
+    transform 0.18s,
+    box-shadow 0.18s;
+}
+button:hover:not(:disabled),
+.button:hover,
+.small-button:hover {
+  background: var(--soft);
+  box-shadow: 2px 2px 0 var(--line);
+}
+button:active:not(:disabled) {
+  transform: translateY(1px);
+}
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+.primary {
+  background: var(--primary-bg);
+  border-color: var(--line);
+  color: var(--primary-ink);
+  box-shadow: 2px 3px 0 var(--line);
+}
+.primary:hover:not(:disabled) {
+  background: var(--primary-hover);
+  color: var(--primary-ink);
+}
+.danger {
+  background: var(--danger-bg);
+  color: var(--red);
+  border-color: var(--line);
+}
+.danger:hover:not(:disabled) {
+  background: var(--danger-hover);
+}
+.danger-text {
+  color: var(--red);
+}
+:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 3px;
+}
+h1:focus {
+  outline: none;
+}
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+h1 {
+  font-family: var(--heading-font);
+  font-size: clamp(32px, 4vw, 48px);
+  font-weight: 700;
+  letter-spacing: -0.035em;
+  line-height: 1.2;
+}
+h2 {
+  font-family: var(--heading-font);
+  font-size: 24px;
+  letter-spacing: -0.025em;
+}
+p {
+  line-height: 1.6;
+  color: var(--muted);
+}
+.page-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+.page-heading p {
+  margin-top: 8px;
+}
+.eyebrow {
+  font-size: 10px;
+  letter-spacing: 0.15em;
+  font-weight: 800;
+  color: var(--green);
+  display: block;
+  margin-bottom: 8px;
+}
+.heading-dot {
+  color: var(--green);
+}
+.page-heading h1 {
+  display: inline-block;
+  background: linear-gradient(
+    transparent 68%,
+    var(--yellow) 68%,
+    var(--yellow) 93%,
+    transparent 93%
+  );
+}
+.panel {
+  border: 1px solid var(--line);
+  background: var(--panel);
+  box-shadow: var(--shadow);
+  border-radius: 22px;
+  padding: 22px;
+}
+label {
+  display: block;
+  font-size: 13px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+input:not([type="checkbox"]),
+select,
+textarea {
+  width: 100%;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--panel);
+  color: var(--text);
+  padding: 11px 12px;
+  min-height: 42px;
+  font-size: 16px;
+}
+textarea {
+  resize: vertical;
+}
+input::placeholder,
+textarea::placeholder {
+  color: var(--muted);
+}
+input[type="checkbox"] {
+  width: 19px;
+  height: 19px;
+  accent-color: var(--green);
+  cursor: pointer;
+  flex: none;
+}
+input:not([type="checkbox"]):focus,
+select:focus,
+textarea:focus {
+  border-color: var(--focus);
+}
+.metadata {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  flex-wrap: wrap;
+  font-size: 12px;
+  color: var(--muted);
+}
+.pill {
+  display: inline-block;
+  padding: 4px 9px;
+  border-radius: 20px;
+  background: var(--mint);
+  color: var(--mint-ink);
+  border: 1px solid var(--line);
+  font-size: 11px;
+  font-weight: 750;
+  text-transform: capitalize;
+}
+.pill.high {
+  background: var(--red-soft);
+  color: var(--red);
+}
+.pill.medium {
+  background: var(--yellow);
+  color: var(--yellow-ink);
+}
+.overdue {
+  color: var(--red);
+  font-weight: 650;
+}
+.actions {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.small-button {
+  font-size: 12px;
+  padding: 7px 10px;
+}
+.empty {
+  padding: 45px 20px;
+  display: grid;
+  justify-items: center;
+  gap: 12px;
+}
+.back-link {
+  display: inline-flex;
+  font-size: 13px;
+  font-weight: 650;
+  margin-bottom: 18px;
+  color: var(--green);
+}
+.field-error,
+.required {
+  color: var(--red);
+  font-size: 13px;
+}
+.field-error {
+  display: block;
+  margin-top: 5px;
+}
+::selection {
+  background: var(--lavender);
+  color: var(--text);
+}
+@media (max-width: 650px) {
+  .page-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .panel {
+    padding: 15px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

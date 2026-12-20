@@ -1,0 +1,4 @@
+.attachments { margin-top: 18px; display: grid; gap: 10px; }
+.attachments form { display: grid; gap: 8px; justify-items: start; }
+.attachments input { max-width: 100%; }
+.file { padding: 8px; border-radius: 8px; background: var(--soft); overflow-wrap: anywhere; }

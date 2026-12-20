@@ -1,0 +1,4 @@
+.modal { border:1px solid var(--line); border-radius:22px; padding:26px; background:var(--panel); color:var(--text); box-shadow:var(--shadow); max-width:420px; width:calc(100% - 32px); }
+.modal::backdrop { background:#221b35a0; }
+.icon { width:42px; height:42px; display:grid; place-items:center; border:1px solid var(--line); background:var(--pink); color:var(--red); border-radius:13px; font-size:24px; font-weight:700; margin-bottom:12px; }
+.actions { justify-content:flex-end; margin-top:20px; }

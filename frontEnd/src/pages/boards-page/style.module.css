@@ -1,0 +1,1 @@
+.page,.card,.form{display:grid;gap:14px}.form{max-width:520px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:18px}.id{font-family:monospace;font-size:12px;overflow-wrap:anywhere}

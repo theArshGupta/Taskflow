@@ -1,0 +1,1 @@
+.comments{display:grid;gap:12px;margin-top:16px}.comment{padding:10px 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}.comment small{color:var(--muted);font-size:11px}.comments form{display:grid;gap:8px}

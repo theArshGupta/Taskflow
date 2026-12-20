@@ -1,0 +1,10 @@
+.card { display:flex; align-items:flex-start; gap:14px; border:1px solid var(--line); border-radius:16px; padding:16px; background:var(--panel); transition:background .2s; }
+.card:hover { background:var(--soft); }
+.card input { margin-top:7px; }
+.body { flex:1; min-width:0; overflow-wrap:anywhere; }
+.title { font-size:18px; font-weight:700; color:var(--text); }
+.done .title { text-decoration:line-through; color:var(--muted); }
+.done { background:var(--mint); }
+.body p { font-size:14px; margin:4px 0 10px; }
+.actions { display:flex; gap:8px; flex-wrap:wrap; }
+@media(max-width:560px){.card{flex-wrap:wrap}.body{flex-basis:75%}.actions{margin-left:33px}}
